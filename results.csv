@@ -1,0 +1,5 @@
+topology,algorithm,nodes,runtime_ms,rounds,final_error
+line,gossip,2000,0.155375,6000,0
+line,gossip,5000,0.407375,15000,0
+line,gossip,10000,0.809083,30000,0
+line,gossip,25000,2.07817,75000,0
